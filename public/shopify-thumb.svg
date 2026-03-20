@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 330" fill="none">
+  <rect width="552" height="330" rx="16" fill="#13162d" />
+  <rect x="20" y="20" width="512" height="30" rx="8" fill="#2d304d" />
+  <circle cx="40" cy="35" r="4" fill="#ff5f56" />
+  <circle cx="52" cy="35" r="4" fill="#ffbd2e" />
+  <circle cx="64" cy="35" r="4" fill="#27c93f" />
+  <text x="50%" y="180" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="40" fill="#95bf47">SHOPIFY APP</text>
+  <rect x="100" y="220" width="352" height="40" rx="4" stroke="#95bf47" stroke-width="2" stroke-dasharray="8 4" />
+</svg>
